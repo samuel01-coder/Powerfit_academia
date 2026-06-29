@@ -1,0 +1,328 @@
+/* ===========================
+   CONFIGURAÇÃO GERAL
+=========================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111;
+    color: white;
+    line-height: 1.6;
+}
+
+/* ===========================
+   CABEÇALHO
+=========================== */
+
+header{
+    background-color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    border-bottom: 3px solid #0077ff;
+}
+
+.logo h1{
+    color: #0099ff;
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+.logo p{
+    color: #ccc;
+    font-size: 1rem;
+}
+
+/* ===========================
+   MENU
+=========================== */
+
+nav ul{
+    list-style: none;
+    display: flex;
+}
+
+nav li{
+    margin-left: 25px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #0099ff;
+}
+
+/* ===========================
+   BANNER
+=========================== */
+
+#banner{
+    text-align: center;
+    padding: 80px 10%;
+    background: linear-gradient(#000,#003366);
+}
+
+#banner h2{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+#banner p{
+    width: 70%;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+/* ===========================
+   BOTÃO
+=========================== */
+
+.botao{
+    background-color: #0088ff;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.botao:hover{
+    background-color: #005fcc;
+}
+
+/* ===========================
+   CONTEÚDO
+=========================== */
+
+.conteudo{
+    width: 85%;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #1d1d1d;
+    border-radius: 10px;
+    border: 2px solid #0066cc;
+}
+
+.conteudo h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #00aaff;
+    text-transform: uppercase;
+}
+
+.conteudo p{
+    text-align: justify;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* ===========================
+   TABELA
+=========================== */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+th{
+    background-color: #0077ff;
+    color: white;
+    padding: 15px;
+}
+
+td{
+    padding: 15px;
+    border: 1px solid #444;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background-color: #2a2a2a;
+}
+
+tr:hover{
+    background-color: #004488;
+}
+
+/* ===========================
+   FORMULÁRIO
+=========================== */
+
+form{
+    margin-top: 20px;
+}
+
+label{
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea{
+
+    width: 100%;
+    padding: 12px;
+
+    border: 2px solid #0077ff;
+
+    border-radius: 6px;
+
+    background-color: #222;
+
+    color: white;
+
+    font-size: 1rem;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    outline: 3px solid #00bfff;
+
+}
+
+button{
+
+    margin-top: 25px;
+
+    padding: 15px;
+
+    width: 100%;
+
+    border: none;
+
+    background-color: #0077ff;
+
+    color: white;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    border-radius: 6px;
+
+}
+
+button:hover{
+
+    background-color: #005ecc;
+
+}
+
+/* ===========================
+   RODAPÉ
+=========================== */
+
+footer{
+
+    background-color: black;
+
+    text-align: center;
+
+    padding: 30px;
+
+    margin-top: 50px;
+
+    border-top: 3px solid #0077ff;
+
+}
+
+footer p{
+
+    margin: 8px 0;
+
+}
+
+/* ===========================
+   CLASSES EXTRAS
+=========================== */
+
+.destaque{
+
+    color: #00aaff;
+
+}
+
+.caixa{
+
+    border: 2px solid #0088ff;
+
+    padding: 20px;
+
+    margin: 20px 0;
+
+}
+
+/* ===========================
+   ID EXEMPLO
+=========================== */
+
+#especial{
+
+    background-color: #003366;
+
+    padding: 20px;
+
+}
+
+/* ===========================
+   RESPONSIVIDADE
+=========================== */
+
+@media(max-width:768px){
+
+header{
+
+    flex-direction: column;
+
+}
+
+nav ul{
+
+    flex-direction: column;
+
+    margin-top: 20px;
+
+}
+
+nav li{
+
+    margin: 10px 0;
+
+}
+
+#banner p{
+
+    width: 100%;
+
+}
+
+.conteudo{
+
+    width: 95%;
+
+}
+
+}
